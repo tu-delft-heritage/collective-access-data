@@ -36,5 +36,13 @@
             "height": 1200,
             "position": 12778
         }
+    ],
+    "isPartOf": [
+        {
+            "@type": "Collection",
+            "name": "Faculteit Elektrotechniek, Wiskunde en Informatica",
+            "sameAs": "https://heritage.tudelft.nl/iiif/collections/ab21b2a7-f103-4ba7-a2cb-6758a189ca1f/schema.json",
+            "identifier": "EWI"
+        }
     ]
 }

@@ -26,11 +26,29 @@
     ],
     "items": [
         {
+            "id": "https://tu-delft-heritage.github.io/collective-access-data/iiif/collections/21c14ff7-60f8-4d0d-80f2-ac9313bb997c.json",
+            "type": "Collection",
+            "label": {
+                "nl": [
+                    "Faculteit Technische Natuurwetenschappen"
+                ]
+            }
+        },
+        {
             "id": "https://tu-delft-heritage.github.io/collective-access-data/iiif/collections/01cdf7cc-4461-4507-9818-3a2eec9e4394.json",
             "type": "Collection",
             "label": {
                 "nl": [
                     "Faculteit Bouwkunde"
+                ]
+            }
+        },
+        {
+            "id": "https://tu-delft-heritage.github.io/collective-access-data/iiif/collections/ab21b2a7-f103-4ba7-a2cb-6758a189ca1f.json",
+            "type": "Collection",
+            "label": {
+                "nl": [
+                    "Faculteit Elektrotechniek, Wiskunde en Informatica"
                 ]
             }
         }
