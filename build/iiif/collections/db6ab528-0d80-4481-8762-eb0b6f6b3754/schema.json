@@ -3,5 +3,7 @@
     "@type": "Collection",
     "@id": "https://heritage.tudelft.nl/iiif/collections/db6ab528-0d80-4481-8762-eb0b6f6b3754/schema.json",
     "name": "Facultaire collecties",
+    "abstract": "De historische collecties van TU Delft tonen ruim 180 jaar onderwijs, onderzoek en innovatie. De collecties omvatten uiteenlopende objecten, van kristalmodellen en maquettes tot telefooncentrales en satellieten",
+    "description": "De Technische Universiteit Delft heeft in de loop van haar ruim 180-jarige bestaan een rijke en diverse verzameling historische collecties opgebouwd. Deze collecties weerspiegelen de ontwikkeling van de universiteit zelf, evenals die van het technisch-wetenschappelijk onderzoek en onderwijs. Een deel van deze objecten wordt centraal beheerd door de TU Delft Library; een ander deel bevindt zich bij de diverse faculteiten. Samen bestrijken ze het volledige spectrum van de universiteit, variërend van maquettes en kristalmodellen tot telefooncentrales en satellieten.",
     "identifier": "Facultair"
 }

@@ -71,6 +71,21 @@
         {
             "label": {
                 "en": [
+                    "Curator"
+                ],
+                "nl": [
+                    "Conservator"
+                ]
+            },
+            "value": {
+                "nl": [
+                    "Chris J. M.  Verhoeven"
+                ]
+            }
+        },
+        {
+            "label": {
+                "en": [
                     "Description"
                 ],
                 "nl": [

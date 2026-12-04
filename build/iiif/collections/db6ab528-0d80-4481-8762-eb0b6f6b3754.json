@@ -22,8 +22,28 @@
                     "Facultaire collecties"
                 ]
             }
+        },
+        {
+            "label": {
+                "en": [
+                    "Description"
+                ],
+                "nl": [
+                    "Beschrijving"
+                ]
+            },
+            "value": {
+                "nl": [
+                    "De Technische Universiteit Delft heeft in de loop van haar ruim 180-jarige bestaan een rijke en diverse verzameling historische collecties opgebouwd. Deze collecties weerspiegelen de ontwikkeling van de universiteit zelf, evenals die van het technisch-wetenschappelijk onderzoek en onderwijs. Een deel van deze objecten wordt centraal beheerd door de TU Delft Library; een ander deel bevindt zich bij de diverse faculteiten. Samen bestrijken ze het volledige spectrum van de universiteit, variërend van maquettes en kristalmodellen tot telefooncentrales en satellieten."
+                ]
+            }
         }
     ],
+    "summary": {
+        "nl": [
+            "De historische collecties van TU Delft tonen ruim 180 jaar onderwijs, onderzoek en innovatie. De collecties omvatten uiteenlopende objecten, van kristalmodellen en maquettes tot telefooncentrales en satellieten"
+        ]
+    },
     "items": [
         {
             "id": "https://tu-delft-heritage.github.io/collective-access-data/iiif/collections/21c14ff7-60f8-4d0d-80f2-ac9313bb997c.json",
