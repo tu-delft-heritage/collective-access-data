@@ -57,6 +57,15 @@
             }
         },
         {
+            "id": "https://tu-delft-heritage.github.io/collective-access-data/iiif/collections/01cdf7cc-4461-4507-9818-3a2eec9e4394.json",
+            "type": "Collection",
+            "label": {
+                "nl": [
+                    "Faculteit Bouwkunde"
+                ]
+            }
+        },
+        {
             "id": "https://tu-delft-heritage.github.io/collective-access-data/iiif/collections/ab21b2a7-f103-4ba7-a2cb-6758a189ca1f.json",
             "type": "Collection",
             "label": {
